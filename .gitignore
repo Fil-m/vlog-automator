@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+.env
+
+# Database
+*.db
+vlog_metadata.db
+test_visual.db
+
+# Output and temp files
+temp_frames/
+*.fcpxml
+*.srt
+*.md
+!README.md
+
+# Video files (just in case)
+*.mp4
+*.mov
+*.avi
+*.mkv
